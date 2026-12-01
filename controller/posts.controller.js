@@ -17,7 +17,7 @@ exports.getAllBlabs = (req, res, next) => {
 };
 
 exports.getBlabsForMe = (req, res, next) => {
-  console.log('GET /posts/getBlabsForMe')
+  console.log('GET /posts/getBlabsForMet')
   console.log('Request Data: '+JSON.stringify(req.body))
   postsService.getBlabsForMe(req.user, (error, results) => {
     if (error) {
